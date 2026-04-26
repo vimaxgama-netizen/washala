@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Decision Time 😈</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #ffd6dc;
+    margin-top: 100px;
+}
+
+h1 {
+    color: #b3003c;
+}
+
+.btn {
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.arsenal {
+    background-color: #ef0107;
+    color: white;
+}
+
+.no {
+    background-color: black;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Wear my favourite outfit or become an Arsenal fan 😏</h1>
+
+<button class="btn arsenal" onclick="handleArsenal()">Arsenal ❤️</button>
+<button class="btn no" onclick="handleNo()">No 😅</button>
+
+<script>
+
+// 🔴 Arsenal button
+function handleArsenal() {
+    document.body.innerHTML = `
+        <h1>Yesss!! ❤️⚽</h1>
+        <p style="max-width:500px;margin:auto;font-size:18px;">
+        I Eliza Washala today make the life changing decision of becoming a devoted Arsenal fan 
+        and reverse my negative words I spoke about the team. 
+        Please welcome me with a warm heart ❤️
+        </p>
+
+        <br>
+        <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="250">
+    `;
+}
+
+
+// ⚫ No button → WhatsApp
+function handleNo() {
+
+    document.body.innerHTML = `
+        <h1>Hmm 😏</h1>
+        <p>Opening WhatsApp...</p>
+    `;
+
+    setTimeout(() => {
+        window.location.href = "https://wa.me/265897454886?text=Since%20I%20refuse%20to%20become%20an%20Arsenal%20fan%20I%20will%20wear%20your%20favourite%20outfit.%20I%20am%20gonna%20wear%20grey%20trouser%20with%20stripes,%20black%20shoes,%20white%20or%20beige%20shirt%20or%20t-shirt%20and%20tsitsi%20ndikalibeulile%20ku%20right%20😂";
+    }, 1500);
+}
+
+</script>
+
+</body>
+</html>
